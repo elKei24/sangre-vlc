@@ -249,6 +249,11 @@
 "lat": 38.3690171,
 "lon": -0.4370921
 },
+"Alicante|ALMORADÍ|ALMORADI-CENTRO CULTURAL LUIS MARTINEZ RUFETE CENTRO CULTURAL LUIS MARTINEZ RUFETE, PLAZA DE SAN ANDRES": {
+"approx": false,
+"lat": 38.1079619,
+"lon": -0.7878737
+},
 "Alicante|ALMORADÍ|ALMORADI-CENTRO DE SALUD, , C/ MAYOR, Nº 110": {
 "approx": false,
 "lat": 38.1038509,
@@ -594,6 +599,11 @@
 "lat": 38.5402776,
 "lon": -0.1713607
 },
+"Alicante|FORMENTERA DE SEGURA|FORMENTERA DEL SEGURA - CONSULTORIO AUXILIAR , C/ FEDERICO GARCIA LORCA Nº 3": {
+"approx": true,
+"lat": 38.0850276,
+"lon": -0.7453557
+},
 "Alicante|FORMENTERA DEL SEGURA|FORMENTERA DEL SEGURA-CONSULTORIO AUXILIAR , C/ FEDERICO GARCIA LORCA, Nº 3": {
 "approx": false,
 "lat": 38.0850625,
@@ -890,6 +900,11 @@
 "lat": 38.1907109,
 "lon": -0.5359129
 },
+"Alicante|SANTA POLA|SANTA POLA-CLUB DEL JUBILADO-ESPECIAL FIN DE AÑO CASA DEL MAR, AVDA. PEREZ OJEDA, Nº27": {
+"approx": false,
+"lat": 38.1907109,
+"lon": -0.5359129
+},
 "Alicante|SANTA POLA|SANTA POLA-CLUB DEL JUBILADO-ESPECIAL NAVIDAD CASA DEL MAR, AVDA. PEREZ OJEDA, Nº27": {
 "approx": false,
 "lat": 38.1920942,
@@ -980,6 +995,11 @@
 "lat": 38.5187788,
 "lon": -0.221421
 },
+"Alicante|VILLENA|VILLENA-ASAMBLEA LOCAL CRUZ ROJA , C/ GRAN CAPITAN, 23": {
+"approx": false,
+"lat": 38.6377452,
+"lon": -0.8692689
+},
 "Alicante|VILLENA|VILLENA-COMPARSA DE PIRATAS , C/ FERRIZ, 6": {
 "approx": false,
 "lat": 38.6291095,
@@ -1069,6 +1089,11 @@
 "approx": false,
 "lat": 39.9284608,
 "lon": -0.20303
+},
+"Castellón|BURRIANA|BURRIANA-CAIXA RURAL CENTRO SOCIAL CAIXA RURAL, C/ CARRERA, 17": {
+"approx": false,
+"lat": 39.8888553,
+"lon": -0.0829142
 },
 "Castellón|BURRIANA|BURRIANA-COFRADIA VIRGEN DOLORES LA LLAR FALLERA, PLAÇA L'ESTACIONETA 4": {
 "approx": false,
@@ -1289,6 +1314,11 @@
 "approx": false,
 "lat": 40.0424256,
 "lon": -0.0715447
+},
+"Castellón|SONEJA|SONEJA-Casa de la Cultura Sala de Exposiciones, CALLE MAYOR, 70": {
+"approx": false,
+"lat": 39.8131739,
+"lon": -0.4318858
 },
 "Castellón|VILA-REAL|VILA-REAL - HOSPITAL LA PLANA HALL PRINCIPAL, CTRA. VILA-REAL A BURRIANA, KM. 0.5": {
 "approx": false,
@@ -1580,6 +1610,11 @@
 "lat": 39.5917307,
 "lon": -0.4622695
 },
+"Valencia|BOCAIRENT|BOCAIRENT - LLAR DELS JUBILATS PLANTA BAIXA, C/ SANTA AGUEDA, 23": {
+"approx": false,
+"lat": 38.7651058,
+"lon": -0.6118413
+},
 "Valencia|BUGARRA|BUGARRA - CENTRO SOCIAL SALA (planta 1a), PLAZA MAYOR, 4": {
 "approx": false,
 "lat": 39.6084315,
@@ -1795,6 +1830,11 @@
 "lat": 39.5402213,
 "lon": -0.3512178
 },
+"Valencia|FONTANARS DELS ALFORINS|FONTANARS DELS ALFORINS - CASA DE CULTURA PLANTA BAIXA, PASSEIG L'OMBRIA, Nº 3": {
+"approx": false,
+"lat": 38.7816558,
+"lon": -0.7840395
+},
 "Valencia|GANDIA|GANDIA - CENTRE SALUT COREA PLANTA BAIXA - DERECHA - ZONA MEDICINA FAMILIAR, C/ BENISSUAI, 22": {
 "approx": false,
 "lat": 38.9759846,
@@ -1900,6 +1940,11 @@
 "lat": 38.9144633,
 "lon": -0.5535651
 },
+"Valencia|LA CAÑADA|PATERNA-LA CAÑADA CENTRO SOCIAL-, C/ SAN VICENTE FERRER, Nº 1": {
+"approx": true,
+"lat": 39.6014306,
+"lon": -1.068046
+},
 "Valencia|LA LLOSA DE RANES|LA LLOSA DE RANES-CENTRO DE SALUD HALL, C/ ALICANTE, S/N": {
 "approx": true,
 "lat": 39.0185366,
@@ -1919,6 +1964,11 @@
 "approx": false,
 "lat": 39.6336172,
 "lon": -0.5912014
+},
+"Valencia|LORIGUILLA|LORIGUILLA SALA MULTIUSOS-REY DON JAIME, REY DON JAIME": {
+"approx": true,
+"lat": 39.4905062,
+"lon": -0.5722427
 },
 "Valencia|MANISES|MANISES-CASA DE CULTURA SALA, C/ MAJOR, 91": {
 "approx": false,
@@ -1975,6 +2025,11 @@
 "approx": false,
 "lat": 39.4727949,
 "lon": -0.4207075
+},
+"Valencia|MOIXENT/MOGENTE|MOIXENT-CASA DE CULTURA SALON DE ACTOS-2º PISO, C/ SANTES RELIQUIES, 3": {
+"approx": false,
+"lat": 38.8741783,
+"lon": -0.7546225
 },
 "Valencia|MONCADA|MONCADA - CENTRE DE SALUT GIMNÀS MATERNAL (PLANTA BAIXA), AVD. MEDITERRÁNEO, 2": {
 "approx": false,
@@ -2181,6 +2236,11 @@
 "lat": 39.5884632,
 "lon": -0.3325421
 },
+"Valencia|RAFELGUARAF|RAFELGUARAF ESPAI JOVE-PLANTA BAIXA, PATI DE LES ESCOLES VELLES, 0": {
+"approx": true,
+"lat": 39.0516722,
+"lon": -0.4550355
+},
 "Valencia|REAL|REAL-BARRACO SALA-PLANTA BAIXA, C/ JOSÉ MARIÁ REGOLF, S/N": {
 "approx": false,
 "lat": 39.3334015,
@@ -2202,6 +2262,11 @@
 "lon": -1.0894782
 },
 "Valencia|RIBA-ROJA DE TURIA|RIBA-ROJA DEL TÙRIA CENTRO SOCIAL-1ª PLANTA, AVD/LA PAZ,1": {
+"approx": false,
+"lat": 39.5462418,
+"lon": -0.5716483
+},
+"Valencia|RIBA-ROJA DE TURIA|RIBA-ROJA DEL TÚRIA CENTRO SOCIAL 1ª PLANTA, AVD/LA PAZ,1": {
 "approx": false,
 "lat": 39.5462418,
 "lon": -0.5716483
@@ -2860,5 +2925,10 @@
 "approx": false,
 "lat": 39.461407,
 "lon": -0.4330359
+},
+"Valencia|YATOVA|YATOVA CENTRO DE RESPIRO, C /DR.PESET ALEXANDRE,7": {
+"approx": true,
+"lat": 39.3848761,
+"lon": -0.8085418
 }
 }
