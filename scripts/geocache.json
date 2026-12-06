@@ -459,6 +459,11 @@
 "lat": 38.8405556,
 "lon": 0.1114813
 },
+"Alicante|DENIA|DENIA-EDIFICIO LLUNATICS, SALA DE USOS MULTIPLES, RONDA DE LES MURALLES, 42": {
+"approx": false,
+"lat": 38.8439485,
+"lon": 0.1068088
+},
 "Alicante|DENIA|DENIA-IES HISTORIADOR CHABAS, SALON DE USOS MULTIPLES, C/ CETO, 1": {
 "approx": false,
 "lat": 38.8304379,
@@ -1350,6 +1355,11 @@
 "lat": 39.7830798,
 "lon": -0.1888803
 },
+"Castellón|FORCALL|FORCALL-ESCOLES , CARRER EXTRAMUROS, 3, 8": {
+"approx": false,
+"lat": 40.6446068,
+"lon": -0.2008558
+},
 "Castellón|JERICA|JERICA-IES JERICA-VIVER ÚSOS MÚLTIPLES-PLANTA BAJA, CARRETERA JERICA-VIVER, S/N, (N-234, 44)": {
 "approx": false,
 "lat": 39.9176256,
@@ -1419,6 +1429,11 @@
 "approx": false,
 "lat": 40.0424256,
 "lon": -0.0715447
+},
+"Castellón|SANT MATEU|SANT MATEU-EDIFICI MULTIFUNCIONAL , CARRER DE LA QUATREMITJANA, Nº 2": {
+"approx": false,
+"lat": 40.4605673,
+"lon": 0.1771734
 },
 "Castellón|SEGORBE|SEGORBE-C.S. INTEGRAT ALTO PALANCIA SALA ESPERA EXTRACCIONES-PLANTA BAJA, CALLE CRONISTA FAUS Y FAUS, S/N": {
 "approx": false,
@@ -1849,6 +1864,11 @@
 "approx": false,
 "lat": 39.2266616,
 "lon": -0.5181475
+},
+"Valencia|CASINOS|CASINOS-CENTRE DE SALUT CONSULTORI LOCAL, CARRER BALSAS, 59": {
+"approx": true,
+"lat": 39.6995635,
+"lon": -0.7073505
 },
 "Valencia|CASTELLAR (VALENCIA)|46026 - CASTELLAR - CENTRO DE SALUD ZONA PEDIATRIA - PLANTA BAJA, C/ VICENTE PUCHOL Nº 11": {
 "approx": true,
@@ -2515,6 +2535,11 @@
 "approx": false,
 "lat": 39.0699958,
 "lon": -0.2694007
+},
+"Valencia|TORRENT|TORRENT - \"CASA DE LA DONA\" VESTIBULO (planta 1a), C/ MUSICO MARIANO PUIG YAGO, 8": {
+"approx": false,
+"lat": 39.4378336,
+"lon": -0.469754
 },
 "Valencia|TORRENT|TORRENT - ANTIC MERCAT MUNICIPAL SALA CIVICA (2a planta), C/ CERVANTES, 1 (PÇA. COLON)": {
 "approx": false,
