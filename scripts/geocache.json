@@ -174,6 +174,11 @@
 "lat": 38.3627181,
 "lon": -0.4972225
 },
+"Alicante|ALICANTE|ALICANTE-C.S.LOS ÁNGELES, SALA PREPARACIÓN AL PARTO 1ª PLANTA, C/ LINARES, Nº 9": {
+"approx": false,
+"lat": 38.3627181,
+"lon": -0.4972225
+},
 "Alicante|ALICANTE|ALICANTE-CENTRO COMERCIAL PUERTA ALICANTE, ANTIGUO LOCAL DE ESTRADIVARIUS 1ª PLANTA, AVDA. JOSÉ MARÍA HERNÁNDEZ MATA S/N": {
 "approx": false,
 "lat": 38.3412286,
@@ -590,6 +595,11 @@
 "lon": -0.77039
 },
 "Alicante|ELCHE|ELCHE-HOSPITAL SOLIDARIO NAVIDAD, GIMNASIO, C/ ALMAZARA, Nº 11": {
+"approx": false,
+"lat": 38.323983,
+"lon": -0.77039
+},
+"Alicante|ELCHE|ELCHE-HOSPITAL SOLIDARIO- ESPECIAL NAVIDAD GIMNASIO, C/ ALMAZARA, Nº 11": {
 "approx": false,
 "lat": 38.323983,
 "lon": -0.77039
@@ -1165,6 +1175,11 @@
 "lat": 40.2438017,
 "lon": 0.2741951
 },
+"Castellón|ALMASSORA/ALMAZORA|ALMASSORA-CENTRO DE SALUD , C/ SANT PERE S/N": {
+"approx": false,
+"lat": 39.9372085,
+"lon": -0.105146
+},
 "Castellón|ALMASSORA/ALMAZORA|ALMASSORA-EFI Electronics For Imaging DONACIÓN EXCLUSIVA PARA PERSONAL, POL. IND. SUPOI-8, CARRER DEL IBERS, 54": {
 "approx": true,
 "lat": 39.9435743,
@@ -1214,6 +1229,11 @@
 "approx": false,
 "lat": 39.9284608,
 "lon": -0.20303
+},
+"Castellón|BORRIOL|BORRIOL-CENTRO DE SALUD SALA DE ESPERA CONSULTAS, AVD SARAGOSSA S/N": {
+"approx": false,
+"lat": 40.0445016,
+"lon": -0.0604762
 },
 "Castellón|BURRIANA|BURRIANA-CAIXA RURAL CENTRO SOCIAL CAIXA RURAL, C/ CARRERA, 17": {
 "approx": false,
@@ -1400,6 +1420,11 @@
 "lat": 39.7830798,
 "lon": -0.1888803
 },
+"Castellón|ESLIDA|ESLIDA-CONSULTORIO MEDICO , C/ FRANCISCO MONDRAGON, 2": {
+"approx": false,
+"lat": 39.8812356,
+"lon": -0.3078739
+},
 "Castellón|FORCALL|FORCALL-ESCOLES , CARRER EXTRAMUROS, 3, 8": {
 "approx": false,
 "lat": 40.6446068,
@@ -1469,6 +1494,11 @@
 "approx": false,
 "lat": 40.3595104,
 "lon": 0.4032881
+},
+"Castellón|RIBESALBES|RIBESALBES-CONSULTORIO MEDICO , C/ CRISTO CALVARIO, 1": {
+"approx": false,
+"lat": 40.0219337,
+"lon": -0.2756275
 },
 "Castellón|SAN JUAN DE MORO|SANT JOAN DE MORÓ-AYUNTAMIENTO PLANTA BAJA (SALÓN EXPOSICIONES), PLAÇA AJUNTAMIENT, S/Nº": {
 "approx": false,
@@ -1649,6 +1679,11 @@
 "approx": false,
 "lat": 39.5127024,
 "lon": -0.3508352
+},
+"Valencia|ALMISERA|ALMISERÀ - CENTRE SOCIAL 1º PIS, CARRER LEPANT, NUM.16": {
+"approx": false,
+"lat": 38.9151296,
+"lon": -0.2849765
 },
 "Valencia|ALMOINES|ALMOINES - CENTRE CULTURAL LA FABRICA PLANTA BAIXA, C/ LA FABRICA Nº 2": {
 "approx": false,
@@ -2125,6 +2160,11 @@
 "lat": 39.5635683,
 "lon": -0.5330948
 },
+"Valencia|L ENOVA|L'ENOVA AUDITORI MUNICIPAL, C/ SAN RAMON S/N": {
+"approx": false,
+"lat": 39.0418408,
+"lon": -0.4791245
+},
 "Valencia|L OLLERIA|L'OLLERIA - CENTRE SOCIAL PLANTA BAIXA, C/ SAN JUAN DE RIBERA, 6": {
 "approx": true,
 "lat": 38.9144633,
@@ -2159,6 +2199,11 @@
 "approx": false,
 "lat": 39.6336172,
 "lon": -0.5912014
+},
+"Valencia|LLUTXENT|LLUTXENT - LLAR DELS JUBILATS 2ª PLANTA, C/ SANT ANTONI, Nº 4": {
+"approx": false,
+"lat": 38.9405988,
+"lon": -0.3555447
 },
 "Valencia|LORIGUILLA|LORIGUILLA SALA MULTIUSOS-REY DON JAIME, REY DON JAIME": {
 "approx": true,
@@ -2465,6 +2510,11 @@
 "approx": true,
 "lat": 39.0516722,
 "lon": -0.4550355
+},
+"Valencia|REAL DE GANDIA|REAL DE GANDIA - CENTRE SALUT PLANTA BAIXA, C/ GERMANIES, 1": {
+"approx": false,
+"lat": 38.9491704,
+"lon": -0.1900603
 },
 "Valencia|REAL|REAL-BARRACO SALA-PLANTA BAIXA, C/ JOSÉ MARIÁ REGOLF, S/N": {
 "approx": false,
@@ -2865,6 +2915,11 @@
 "approx": false,
 "lat": 39.3944921,
 "lon": -0.3983596
+},
+"Valencia|VALÈNCIA|46018 FALLA PLAZA PATRAIX CASAL FALLERO PLAZA PATRAIX, C/ CHURAT I SAURI, 10": {
+"approx": false,
+"lat": 39.4634579,
+"lon": -0.3919459
 },
 "Valencia|VALÈNCIA|46018-ASO.CULT.FALLA OLIVERETA CERDÀ I RICO CASAL-PLANTA BAIXA, C/ OLIVERETA, 5": {
 "approx": false,
