@@ -359,6 +359,11 @@
 "lat": 38.0850096,
 "lon": -0.7277036
 },
+"Alicante|BENISSA|BENISSA-CENTRO DE EXCELENCIA, , C/ ESCOTO, 72": {
+"approx": false,
+"lat": 38.7142875,
+"lon": 0.0452862
+},
 "Alicante|BENISSA|BENISSA-CENTRO DE EXCELENCIA, , C/ ESCOTO, 98": {
 "approx": false,
 "lat": 38.7140307,
@@ -423,6 +428,11 @@
 "approx": false,
 "lat": 38.1565195,
 "lon": -0.800486
+},
+"Alicante|CAÑADA|CAÑADA-CONSULTORIO MÉDICO AUXILIAR, HALL PRINCIPAL, C/ PINTOR SOROLLA, Nº 35": {
+"approx": false,
+"lat": 38.6760779,
+"lon": -0.8069371
 },
 "Alicante|COCENTAINA|COCENTAINA-CENTRO SOCIAL REAL BLANC, SALON DE ACTOS, AVENIDA REAL BLANC, 1": {
 "approx": false,
@@ -628,6 +638,11 @@
 "approx": true,
 "lat": 38.2653307,
 "lon": -0.6988391
+},
+"Alicante|ELDA|ELDA- CD.ELDENSE ESTADIO NUEVO PEPICO AMAT ESTADIO NUEVO PEPICO AMAT, C. HEIDELBERG, S/N": {
+"approx": false,
+"lat": 38.467473,
+"lon": -0.7961443
 },
 "Alicante|ELDA|ELDA-CENTRO CIVICO Y JUVENIL SALON POLIVALENTE, AVDA CHAPI,36- PLAZA DE LA FICIA": {
 "approx": false,
@@ -1210,6 +1225,11 @@
 "lat": 39.7521228,
 "lon": -0.2251286
 },
+"Castellón|ALMENARA|ALMENARA-FPA Paulo Freire-VI Festa de la Donació SALA, CARRER BURRIANA, NUM.3": {
+"approx": true,
+"lat": 39.7521228,
+"lon": -0.2251286
+},
 "Castellón|ALTURA|ALTURA-CONSULTORIO AUXILIAR PLANTA BAJA, C/ BRUNO SEBASTIAN, 7": {
 "approx": false,
 "lat": 39.8500572,
@@ -1269,6 +1289,11 @@
 "approx": false,
 "lat": 39.9880952,
 "lon": -0.0288474
+},
+"Castellón|CASTELLÓ DE LA PLANA|12004-CASTELLÓN-CENTRO DE SALUD ILLES COLUMBRETES GIMNASIO MATRONA, PLAZA ILLES COLUMBRETES, S/N": {
+"approx": false,
+"lat": 39.9860347,
+"lon": -0.0377354
 },
 "Castellón|CASTELLÓ DE LA PLANA|12005- CASTELLÓN-CENTRO SALUD PALLETER LOCAL, C/ PALLETER S/N": {
 "approx": false,
@@ -2931,6 +2956,11 @@
 "lat": 39.4979897,
 "lon": -0.3558258
 },
+"Valencia|VALÈNCIA|46018-CENTRE DE SALUT TRES FORQUES AREA DE MATRONAS-PLANTA BAJA, C/ DE LES TRES FORQUES, 98": {
+"approx": false,
+"lat": 39.4651852,
+"lon": -0.4054944
+},
 "Valencia|VALÈNCIA|46018-CENTRE SALUT TRES FORQUES AREA DE MATRONAS-PLANTA BAJA, C/ DE LES TRES FORQUES, 98": {
 "approx": false,
 "lat": 39.4678591,
@@ -3267,6 +3297,11 @@
 "lon": -0.5705555
 },
 "Valencia|XATIVA|XATIVA-HOSPITAL LLUÍS ALCANYÍS -HALL-SALÓN DE ACTOS-1º PISO, CTRA. XATIVA A SILLA KM 2": {
+"approx": false,
+"lat": 39.0067794,
+"lon": -0.5095724
+},
+"Valencia|XATIVA|XATIVA-HOSPITAL LLUÍS ALCANYÍS HALL SALÓN DE ACTOS-1º PISO, CTRA. XATIVA A SILLA KM 2": {
 "approx": false,
 "lat": 39.0067794,
 "lon": -0.5095724
