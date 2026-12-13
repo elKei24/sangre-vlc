@@ -2,12 +2,14 @@
 """Fetch the official donation schedule, geocode locations, write data.json."""
 import datetime as dt
 import html
+import http.client
 import json
 import pathlib
 import re
 import sys
 import time
 import unicodedata
+import urllib.error
 import urllib.parse
 import urllib.request
 
@@ -27,10 +29,24 @@ ROW_RE = re.compile(
     r'<td[^>]*horario">\s*<b[^>]*>[^<]*</b>([^<]*)</td>')
 
 
-def get(url):
+RETRY_CODES = (429, 500, 502, 503, 504)
+
+
+def get(url, retries=6):
+    """GET `url` as text. The GVA server drops connections now and then (SSL EOF, reset,
+    timeout), so wait 5, 10, 20, ... seconds and try again before giving up."""
     req = urllib.request.Request(url, headers={"User-Agent": UA})
-    with urllib.request.urlopen(req, timeout=60) as r:
-        return r.read().decode("utf-8")
+    for attempt in range(retries):
+        try:
+            with urllib.request.urlopen(req, timeout=60) as r:
+                return r.read().decode("utf-8")
+        except (OSError, http.client.HTTPException) as e:
+            fatal = isinstance(e, urllib.error.HTTPError) and e.code not in RETRY_CODES
+            if fatal or attempt == retries - 1:
+                raise
+            wait = 5 * 2 ** attempt
+            print(f"{e}; retry {attempt + 1}/{retries - 1} in {wait}s: {url}", file=sys.stderr)
+            time.sleep(wait)
 
 
 def clean(s):

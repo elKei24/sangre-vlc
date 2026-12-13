@@ -1,4 +1,8 @@
 import datetime as dt
+import ssl
+import urllib.error
+import urllib.request
+
 import scrape
 
 PAGE = """<p class="subtitulo2">Viernes, 2 de enero</p><table>
@@ -29,4 +33,49 @@ assert scrape.town_name("VILA JOIOSA (LA)") == "LA VILA JOIOSA"
 assert scrape.matches("AVD. MEDITERRÁNEO, 2", "Centre de Salut Moncada Avinguda de la Mediterrània") == 1
 assert scrape.matches("C/ SAN JUAN DE RIBERA, 6", "S.S. Juan XXIII") == 0.5
 assert scrape.matches("MONCADA", "Montcada / Moncada") == 1
+
+
+# get() retries dropped connections with back-off, but not a plain client error.
+class _Response:
+    def __init__(self, body):
+        self.body = body
+
+    def __enter__(self):
+        return self
+
+    def __exit__(self, *exc):
+        pass
+
+    def read(self):
+        return self.body
+
+
+calls, waits = [], []
+
+
+def _flaky_urlopen(req, timeout):
+    calls.append(req.full_url)
+    if len(calls) < 3:
+        raise urllib.error.URLError(ssl.SSLEOFError("EOF occurred in violation of protocol"))
+    return _Response(b"ok")
+
+
+def _not_found(req, timeout):
+    calls.append(req.full_url)
+    raise urllib.error.HTTPError(req.full_url, 404, "Not Found", {}, None)
+
+
+real_urlopen, real_sleep = urllib.request.urlopen, scrape.time.sleep
+urllib.request.urlopen, scrape.time.sleep = _flaky_urlopen, waits.append
+try:
+    assert scrape.get("https://example.org/") == "ok" and len(calls) == 3 and waits == [5, 10], (calls, waits)
+    calls.clear()
+    urllib.request.urlopen = _not_found
+    try:
+        scrape.get("https://example.org/")
+        assert False, "404 must not be retried"
+    except urllib.error.HTTPError:
+        assert len(calls) == 1, calls
+finally:
+    urllib.request.urlopen, scrape.time.sleep = real_urlopen, real_sleep
 print("ok")
