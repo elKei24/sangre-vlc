@@ -364,6 +364,11 @@
 "lat": 38.5437792,
 "lon": -0.1025789
 },
+"Alicante|BENIDORM|BENIDORM-I.E.S. LA ALMADRAVA, SALA DE PROFESORES, C/ LLAÜT, Nº.10": {
+"approx": false,
+"lat": 38.5524146,
+"lon": -0.1212242
+},
 "Alicante|BENIJOFAR|BENIJOFAR-CONSULTORIO AUXILIAR CONSULTORIO AUXILIAR, C/ TORREVIEJA, Nº 13": {
 "approx": false,
 "lat": 38.0850096,
@@ -609,12 +614,22 @@
 "lat": 38.323983,
 "lon": -0.77039
 },
+"Alicante|ELCHE|ELCHE-HOSPITAL SOLIDARIO GIMNASIO, C/ALMAZARA Nº 11": {
+"approx": false,
+"lat": 38.323983,
+"lon": -0.77039
+},
 "Alicante|ELCHE|ELCHE-HOSPITAL SOLIDARIO NAVIDAD GIMNASIO, C/ ALMAZARA, Nº 11": {
 "approx": false,
 "lat": 38.323983,
 "lon": -0.77039
 },
 "Alicante|ELCHE|ELCHE-HOSPITAL SOLIDARIO NAVIDAD, GIMNASIO, C/ ALMAZARA, Nº 11": {
+"approx": false,
+"lat": 38.323983,
+"lon": -0.77039
+},
+"Alicante|ELCHE|ELCHE-HOSPITAL SOLIDARIO TARDE GIMNASIO, C/ALMAZARA Nª11": {
 "approx": false,
 "lat": 38.323983,
 "lon": -0.77039
@@ -1410,6 +1425,11 @@
 "lat": 39.9959838,
 "lon": -0.0221555
 },
+"Castellón|CASTELLÓ DE LA PLANA|CASTELLÓ-SACMI IBÉRICA S.A. (SOLO EMPLEADOS), GRAN VÍA DE TÀRREGA MONTEBLANCO, 263,": {
+"approx": true,
+"lat": 39.9860347,
+"lon": -0.0377354
+},
 "Castellón|CASTELLÓ DE LA PLANA|CASTELLÓ-TAU PORCELÁNICO DONACIÓN EXCLUSIVA PARA PERSONAL, CTRA. ALCORA CV-16, KM. 2,2": {
 "approx": false,
 "lat": 39.9927166,
@@ -1449,6 +1469,11 @@
 "approx": false,
 "lat": 39.9850118,
 "lon": -0.0325848
+},
+"Castellón|CASTELLÓ DE LA PLANA|CASTELLÓN-UJI CIENCIAS DE LA SALUD HALL-PRINCIPAL, AVDA. VICENTE SOS BAYNAT": {
+"approx": false,
+"lat": 39.9902938,
+"lon": -0.0662416
 },
 "Castellón|CASTELLÓ DE LA PLANA|CASTELLÓN-UJI- HUMANIDADES HALL, AVENIDA DE VICENT SOS BAYNAT, S/N": {
 "approx": false,
@@ -1520,6 +1545,11 @@
 "lat": 40.6214291,
 "lon": -0.0992732
 },
+"Castellón|NULES|NULES-SALON MULTIFUNCIONAL , CARRER MARC ANTONIO ORTÍ, 2,": {
+"approx": false,
+"lat": 39.8484981,
+"lon": -0.1570208
+},
 "Castellón|ONDA|ONDA-CENTRO DE SALUD ONDA I , CARRER BALMES, S/N,": {
 "approx": false,
 "lat": 39.9623185,
@@ -1590,6 +1620,11 @@
 "lat": 39.9429915,
 "lon": -0.1069215
 },
+"Castellón|VILA-REAL|VILA-REAL-CENTRO SALUD \"EL PILAR\" , C/ MARTÍ LHUMÁ, 13": {
+"approx": true,
+"lat": 39.9372616,
+"lon": -0.1004465
+},
 "Castellón|VILA-REAL|VILA-REAL-PAMESA CERÁMICA COMPACTTO (Solo Empleados), CL. PINA DE MONTALGRAO, 2 (CTRA. VILLARREAL-ONDA, KM. 2,7)": {
 "approx": false,
 "lat": 39.9492957,
@@ -1629,6 +1664,11 @@
 "approx": false,
 "lat": 38.8389003,
 "lon": -0.5219925
+},
+"Valencia|ALBAIDA|ALBAIDA - INSTITUT JOSE SEGRELLES AULA - 019, AVDA. JOSEP GINER I MARCOS, 5": {
+"approx": false,
+"lat": 38.8353867,
+"lon": -0.5238817
 },
 "Valencia|ALBALAT DE LA RIBERA|ALBALAT DE LA RIBERA-CENTRE DOTACIONAL PLANTA BAJA, C/ LA SEQUIA, S/N": {
 "approx": false,
@@ -1995,6 +2035,11 @@
 "lat": 39.071179,
 "lon": -0.5654595
 },
+"Valencia|CARLET|CARLET-I.E.S. EDUARDO PRIMO MARQUÉS AULA MONTESORI, C/ CORBELLA, 141": {
+"approx": false,
+"lat": 39.224281,
+"lon": -0.5217838
+},
 "Valencia|CARLET|CARLET-SALÓN GINER PLANTA BAIXA, PLAZA GINER 9-11": {
 "approx": false,
 "lat": 39.2266616,
@@ -2301,6 +2346,11 @@
 "lon": -0.5706772
 },
 "Valencia|MASIA DEL OLIVERAL (P.I.) RIBA-ROJA|RIBA-ROJA DE TÚRIA-EMUCA SALITA 1ª PLANTA (SOLO EMPLEADOS), POLIGONO INDUSTRIAL EL OLIVERAL, CALLE H, 4": null,
+"Valencia|MASSALAVES|MASSALAVÉS - CÀMARA AGRARIA SALA (Planta baixa), C/ Alberto Villalba, 24": {
+"approx": false,
+"lat": 39.1418179,
+"lon": -0.5230166
+},
 "Valencia|MASSALFASSAR|MASSALFASSAR-SALA POLIVALENT SALA POLIVALENT (JUNT CONSULTORI AUXILIAR), CARRER DE SANT LLORENÇ, 32-34": {
 "approx": false,
 "lat": 39.5597382,
@@ -2441,6 +2491,11 @@
 "lat": 39.5043369,
 "lon": -0.4429958
 },
+"Valencia|PATERNA|PATERNA - IES HENRI MATISSE (SOLO PROFESORES Y ALUMNOS) 'SUM' -Aula d'Usos Múltiples (planta baja), C/ ENRIC VALOR S/N": {
+"approx": false,
+"lat": 39.5104405,
+"lon": -0.4500263
+},
 "Valencia|PATERNA|PATERNA - PATRONATO INTERMUNICIPAL FCO. ESTEVE HALL y AULAS (PLANTA BAJA), C/ VICENTE CARDONA, 28 BJ (ESQ. AVD. DEL TESTAR)": {
 "approx": false,
 "lat": 39.5006443,
@@ -2510,6 +2565,11 @@
 "approx": false,
 "lat": 39.6672772,
 "lon": -0.2156799
+},
+"Valencia|PUERTO DE SAGUNTO|PORT DE SAGUNT-CIPFP Eduardo Merello BIBLIOTECA, CARRER PERIODISTA AZZATI, S/N": {
+"approx": false,
+"lat": 39.6653281,
+"lon": -0.2276482
 },
 "Valencia|PUERTO DE SAGUNTO|PORT DE SAGUNT-CIPFP La Laboral AULA EMPREN, CARRETERA SAGUNT-PORT DE SAGUNT": {
 "approx": false,
@@ -2680,6 +2740,16 @@
 "approx": false,
 "lat": 39.358111,
 "lon": -0.4117195
+},
+"Valencia|SILLA|SILLA-I.E.S. ENRIC VALOR AULA USOS MULTIPLES, C/ AUSIAS MARCH, S/N": {
+"approx": false,
+"lat": 39.3577327,
+"lon": -0.4121182
+},
+"Valencia|SILLA|SILLA-I.E.S. ENRIC VALOR SALA USOS MULTIPLES, C/ AUSIAS MARCH S/N": {
+"approx": false,
+"lat": 39.3577327,
+"lon": -0.4121182
 },
 "Valencia|SOLLANA|SOLLANA-CONSULTORIO HALL, PLAZA JOAN FUSTER, 3": {
 "approx": false,
@@ -3066,6 +3136,11 @@
 "lat": 39.4827272,
 "lon": -0.3585798
 },
+"Valencia|VALÈNCIA|46020-COLEGIO CLARET SALON DE ACTOS, C/ SOLEDAD DOMENECH, 12": {
+"approx": false,
+"lat": 39.484269,
+"lon": -0.3616838
+},
 "Valencia|VALÈNCIA|46020-FALLA FEDERIC MISTRAL-MURTA LOCAL, C/ UTIEL, Nº 11": {
 "approx": false,
 "lat": 39.4857632,
@@ -3295,6 +3370,11 @@
 "approx": false,
 "lat": 39.4723107,
 "lon": -0.3677695
+},
+"Valencia|VALÈNCIA|VALENCIA-I.E.S. CONSELLERÍA SALÓN DE ACTOS, C/ MONESTIR DE POBLET, S/N": {
+"approx": false,
+"lat": 39.4839398,
+"lon": -0.3968402
 },
 "Valencia|VALÈNCIA|VALENCIA-MAPFRE SEGUROS-SOLO EMPLEADOS SALA 7ª planta, PASEO ALAMEDA 35": {
 "approx": false,
