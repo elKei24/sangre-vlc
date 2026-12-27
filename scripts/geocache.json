@@ -1805,6 +1805,11 @@
 "lat": 40.4779373,
 "lon": 0.4671448
 },
+"Castellón|VINAROS|VINARÒS-HOSPITAL COMARCAL DE VINARÒS , AVENIDA GIL DE ATROCILLO, S/Nº": {
+"approx": false,
+"lat": 40.464099,
+"lon": 0.4500938
+},
 "Castellón|VINAROS|VINARÒS-HOSPITAL COMARCAL DE VINARÒS HALL, AVENIDA GIL DE ATROCILLO, S/Nº": {
 "approx": false,
 "lat": 40.4594553,
@@ -3227,6 +3232,11 @@
 "lat": 39.4888576,
 "lon": -0.3731548
 },
+"Valencia|VALÈNCIA|46009-FALLA VILLANUEVA DE CASTELLÓN CASAL, HORTICULTOR GALAN,9": {
+"approx": true,
+"lat": 39.4697065,
+"lon": -0.3763353
+},
 "Valencia|VALÈNCIA|46009-IGLESIA ADVENTISTA DEL SÉPTIMO DÍA HALL, C/VIVES,33": {
 "approx": false,
 "lat": 39.4735877,
@@ -3296,6 +3306,11 @@
 "approx": false,
 "lat": 39.4563809,
 "lon": -0.3637589
+},
+"Valencia|VALÈNCIA|46013 - COLEGIO OFICIAL DE MEDICOS SALA EXPOSICIONES (Planta baja), AVDA. DE LA PLATA, 34": {
+"approx": false,
+"lat": 39.4548737,
+"lon": -0.3676572
 },
 "Valencia|VALÈNCIA|46013- CENTRO COMERCIAL SALER LOCAL FRENTE A CARREFOUR, AV. DEL PROFESSOR LOPEZ PIÑERO, 16": {
 "approx": false,
