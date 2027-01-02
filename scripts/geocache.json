@@ -379,6 +379,11 @@
 "lat": 38.3430927,
 "lon": -0.7596887
 },
+"Alicante|ASPE|ASPE-ECCE HOMO (CASA DE LA HERMANDAD) , C/ GUZMAN EL BUENO, Nº3": {
+"approx": false,
+"lat": 38.348975,
+"lon": -0.7715213
+},
 "Alicante|BANYERES DE MARIOLA|BANYERES DE MARIOLA-CENTRO DE SALUD, ZONA ENFERMERIA, ENTRADA POR URGENCIAS, C/ FRAY LEONARDO": {
 "approx": false,
 "lat": 38.716888,
@@ -1069,6 +1074,11 @@
 "approx": false,
 "lat": 38.4800309,
 "lon": -0.7996411
+},
+"Alicante|PETRER|PETRER-COMPARSA ESTUDIANTES SEDE 'EL CAMPUS', C/ LEOPOLDO PARDINEZ, 13": {
+"approx": false,
+"lat": 38.4831939,
+"lon": -0.77314
 },
 "Alicante|PETRER|PETRER-SALA ESPAI BLANC SALA ESPAI BLANC, C/ GABRIEL PAYÁ, 12": {
 "approx": false,
